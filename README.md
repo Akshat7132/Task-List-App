@@ -1,29 +1,39 @@
-# EdBytes Milestone 3 — Small Task List
+# Task List App
 
-A small task list built with plain HTML, CSS and JavaScript. It supports adding nonblank tasks, deleting individual tasks, and saving/restoring the list with browser `localStorage`. It has no external runtime dependencies.
+A simple and responsive task management web application built using HTML, CSS, and JavaScript.
 
-## Files
-- `index.html` — page structure and task form
-- `styles.css` — responsive page styling
-- `app.js` — add, delete, render, and save/load logic
-- `TEST-NOTE.md` — required test note and learning note
-- `tests/behavior-tests.js` — dependency-free behavior checks
+The application allows users to manage their daily tasks by adding new tasks, deleting completed or unwanted tasks, and automatically saving their task list using browser Local Storage.
 
-## Run locally
-1. Extract the folder.
-2. Open `index.html` in a modern browser.
-3. Enter a task and select **Add task**.
-4. Refresh the page; the task should still be listed.
-5. Select **Delete** beside a task to remove it.
+## Features
 
-Tasks are stored in this browser on this device. They are not synced across devices.
+- Add new tasks
+- Delete individual tasks
+- Prevent empty task submissions
+- Automatically save tasks using Local Storage
+- Restore tasks after refreshing the browser
+- Responsive user interface
 
-## Run the included behavior tests
-From this folder, run:
+## Technologies Used
 
-```bash
-node tests/behavior-tests.js
-```
+- HTML5
+- CSS3
+- JavaScript
+- Browser Local Storage
 
-## Note about the supplied starter
-The EdBytes starter ZIP could not be retrieved in this workspace. This folder is a standalone implementation of the published requirements, not an edit of the original supplied starter files. Before final mentor submission, compare/adapt it to the downloaded starter pack if your mentor requires the exact starter files, or provide the ZIP so it can be integrated directly.
+## Project Structure
+
+- `index.html` — Application structure
+- `styles.css` — Styling and responsive layout
+- `app.js` — Application functionality
+- `tests/behavior-tests.js` — Behavior tests
+
+## How to Run
+
+1. Clone or download this repository.
+2. Open the project folder.
+3. Open `index.html` in your browser.
+4. Start managing your tasks.
+
+## Purpose
+
+This project demonstrates basic frontend development concepts, DOM manipulation, event handling, and browser storage.
