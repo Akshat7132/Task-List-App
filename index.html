@@ -1,66 +1,116 @@
+
 <!doctype html>
 <html lang="en">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#f6f7fb">
-  <meta name="description" content="A simple task list that saves tasks between visits.">
-  <title>Task List | EdBytes Milestone 3</title>
+  <meta name="description" content="A simple task manager that saves tasks between visits.">
+  <title>Daymark | Task Manager</title>
   <link rel="stylesheet" href="styles.css">
   <script src="app.js" defer></script>
 </head>
 <body>
   <main class="page-shell">
+
     <header class="topbar" aria-label="Page header">
       <a class="brand" href="#main" aria-label="Daymark home">
-        <span class="brand-mark" aria-hidden="true"><span></span><span></span><span></span></span>
+        <span class="brand-mark" aria-hidden="true">
+          <span></span><span></span><span></span>
+        </span>
         <span>daymark<span class="brand-dot">.</span></span>
       </a>
-      <span class="course-tag">EDBYTES · MILESTONE 03</span>
     </header>
 
     <section class="intro" aria-labelledby="page-title">
-      <p class="eyebrow"><span class="eyebrow-line"></span> A LITTLE MORE FOCUS, EVERY DAY</p>
-      <h1 id="page-title">Make room for<br><span>what matters.</span></h1>
-      <p class="intro-copy">A simple place to keep track of your next steps. Add a task when it comes to mind, then clear it when it is done.</p>
+      <p class="eyebrow">
+        <span class="eyebrow-line"></span>
+        A LITTLE MORE FOCUS, EVERY DAY
+      </p>
+
+      <h1 id="page-title">
+        Make room for<br>
+        <span>what matters.</span>
+      </h1>
+
+      <p class="intro-copy">
+        A simple place to keep track of your next steps.
+        Add a task when it comes to mind, then clear it when it is done.
+      </p>
     </section>
 
     <section class="task-panel" id="main" aria-labelledby="task-heading">
+
       <div class="panel-heading">
         <div>
           <p class="panel-kicker">YOUR WORKSPACE</p>
           <h2 id="task-heading">My tasks</h2>
         </div>
-        <div class="task-count" aria-live="polite"><span id="task-count">0</span><span id="count-label"> tasks</span></div>
+
+        <div class="task-count" aria-live="polite">
+          <span id="task-count">0</span>
+          <span id="count-label"> tasks</span>
+        </div>
       </div>
 
       <form class="add-form" id="task-form" novalidate>
         <label class="sr-only" for="task-input">New task</label>
+
         <div class="input-wrap">
           <span class="input-plus" aria-hidden="true">+</span>
-          <input id="task-input" name="task" type="text" maxlength="120" placeholder="What needs to get done?" autocomplete="off" aria-describedby="form-message">
+          <input
+            id="task-input"
+            name="task"
+            type="text"
+            maxlength="120"
+            placeholder="What needs to get done?"
+            autocomplete="off"
+            aria-describedby="form-message"
+          >
         </div>
-        <button class="add-button" type="submit"><span aria-hidden="true">+</span> Add task</button>
+
+        <button class="add-button" type="submit">
+          <span aria-hidden="true">+</span> Add task
+        </button>
       </form>
-      <p class="form-message" id="form-message" role="status" aria-live="polite"></p>
+
+      <p
+        class="form-message"
+        id="form-message"
+        role="status"
+        aria-live="polite"
+      ></p>
 
       <div class="list-heading">
         <span>UP NEXT</span>
         <span class="list-hint">Your list is saved on this device</span>
       </div>
+
       <ul class="task-list" id="task-list" aria-label="Your tasks"></ul>
+
       <div class="empty-state" id="empty-state">
-        <div class="empty-icon" aria-hidden="true"><span></span><span></span><span></span></div>
+        <div class="empty-icon" aria-hidden="true">
+          <span></span><span></span><span></span>
+        </div>
+
         <p class="empty-title">A fresh start.</p>
-        <p class="empty-copy">Your list is clear. Add your first task above.</p>
+        <p class="empty-copy">
+          Your list is clear. Add your first task above.
+        </p>
       </div>
-      <p class="storage-note"><span class="storage-dot" aria-hidden="true"></span> Tasks stay saved after you refresh this page.</p>
+
+      <p class="storage-note">
+        <span class="storage-dot" aria-hidden="true"></span>
+        Tasks stay saved after you refresh this page.
+      </p>
+
     </section>
 
     <footer class="footer">
       <span>Small steps add up.</span>
-      <span>Made for learning · EdBytes</span>
+      <span>Daymark Task Manager</span>
     </footer>
+
   </main>
 </body>
 </html>
